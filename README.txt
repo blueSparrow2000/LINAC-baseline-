@@ -52,4 +52,6 @@ Since non-zero element is always 1, PivotInverse can be simplified to 1.
 Added REF mode for only forward elimination step.
 Added timer.
 
+## LINAC original code link
 
+https://github.com/GDeLaurentis/linac
