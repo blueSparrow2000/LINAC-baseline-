@@ -9,7 +9,9 @@ make
 # test examples
 srun -p class2 -N 1 --gres=gpu:1 bash test.sh
 
-########################## execute Gauss elimination on matrices in datasets_new  
+########################## execute Gauss elimination on matrices in datasets_new, datasets_single 7 times each
+# before executing below codes, you need to move matrix data to datasets_new, datasets_single folders
+# each dataset can be obtained from bit-pack code's generator in https://github.com/blueSparrow2000/Bit-Packed-Binary-Gauss-Elimination
 
 # matrix size m=2n with doubling n
 srun -p class2 -N 1 --gres=gpu:1 bash test.sh datasets_new 7 all
